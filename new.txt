@@ -1,2 +1,5 @@
 This is a new file.
+
 This is changed from branch-master.
+This is changed from branch-conflict.
+
